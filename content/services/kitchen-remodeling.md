@@ -76,7 +76,7 @@ faqs:
       <h2>A Careful, Local Approach</h2>
     </div>
     <div class="grid-3">
-      <div class="card"><h3>Licensed &amp; Insured</h3><p>Licensed work is done under A Home Builders LLC, Certified General Contractor CGC1532614 (Tropical Bay Builders is its DBA). We're insured for homes and businesses.</p></div>
+      <div class="card"><h3>Licensed &amp; Insured</h3><p>Licensed work is done under A Home Builders LLC, a Certified General Contractor. Its license is CGC1532614. Tropical Bay Builders is its DBA. We're insured for homes and businesses.</p></div>
       <div class="card"><h3>Free, Honest Estimates</h3><p>No pressure and no tricks. You just get a clear price based on the real size of your job.</p></div>
       <div class="card"><h3>Questions After the Job?</h3><p>If something does not look right after we leave, tell us. We will take a look.</p></div>
     </div>

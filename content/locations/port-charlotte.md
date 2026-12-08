@@ -17,7 +17,7 @@ faqs:
   - question: "Do you work on both retirement community and canal-front homes in Port Charlotte?"
     answer: "Yes. We take on jobs across the whole mix in this town. That means homes in retirement communities and on canal-front lots. It also means regular inland homes. We plan each job for its own conditions."
   - question: "Do you offer free estimates in Port Charlotte?"
-    answer: "Yes. Estimates are free, with no strings attached. Call (941) 393-1144, 24/7."
+    answer: "Yes. Estimates are free, with no strings attached. Call (941) 393-1144 to set one up."
   - question: "Are you licensed and insured?"
     answer: "Yes. Tropical Bay Builders, a DBA of A Home Builders LLC (Certified General Contractor CGC1532614), is a licensed and insured general contractor. We are locally owned and based in North Port, FL."
   - question: "Do you handle permits for new homes and additions?"
@@ -42,7 +42,7 @@ faqs:
     <p>In Port Charlotte, we do <a href="/services/kitchen-remodeling">kitchen remodeling</a> and <a href="/services/bathroom-remodeling">bathroom remodeling</a>. We also do <a href="/services/exterior-remodel-additions">exterior remodels and additions</a>, and full new builds. Bathroom jobs include licensed plumbing and electrical work. We handle the permits for new builds and additions.</p>
     <h2>Storm &amp; Water Damage Restoration in Port Charlotte</h2>
     <p>Did storm, water, or fire damage hit your home or business in Port Charlotte? One crew handles both the restoration and the rebuild. See our <a href="/services/storm-damage-restoration">storm damage restoration</a>, <a href="/services/water-damage-extraction">water damage and extraction</a>, and <a href="/services/fire-damage-restoration">fire damage restoration</a> services. You can also ask about <a href="/services/storm-mitigation">storm mitigation</a>.</p>
-    <p>We're locally owned and based in North Port. Our regular service area includes Port Charlotte. One crew does it all: remodels, new builds, and damage repair. You can call us 24/7.</p>
+    <p>We're locally owned and based in North Port. Our regular service area includes Port Charlotte. One crew does it all: remodels, new builds, and damage repair. Call us to set up a free estimate.</p>
     <div class="content-layout">
       <div class="content-main">
         <h3>What We Build &amp; Repair in Port Charlotte</h3>
@@ -69,7 +69,7 @@ faqs:
         <p>So much of this town sits along canals that feed into Charlotte Harbor. So the outside of each home here fights salt air all the time. It is low-level, but it never stops. Most inland Florida homes never deal with it. If you leave it alone, it wears down roofing, siding, and fencing. It wears them far faster than the maker's rated lifespan would suggest. It affects homes in the older areas near Edgewater Drive. It also affects newer builds around Peachland Boulevard. The rate is just a bit different. It depends on how close they are to open water.</p>
         <div class="callout"><p>"Waterfront properties in Port Charlotte aren't harder to build on because they're difficult. They're harder because the salt gets a head start if materials aren't picked with that in mind from day one."</p></div>
         <h3>What to Expect on Your First Job</h3>
-        <p>Every job in Port Charlotte starts with a free estimate, with no strings attached. We're a licensed and insured, locally owned general contractor. If something's not right after the job, we'll make it right. Call (941) 393-1144, 24/7.</p>
+        <p>Every job in Port Charlotte starts with a free estimate, with no strings attached. We're a licensed and insured, locally owned general contractor. If something's not right after the job, we'll make it right. Call (941) 393-1144 today.</p>
         <h3>Frequently Asked Questions</h3>
         <div class="faq-list">
           <details class="faq-item"><summary>How often do canal-front homes in Port Charlotte need outside upkeep?<span class="faq-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><p>For most canal and waterfront homes, an outside check each year or two helps. Salt air off the Harbor wears out roofing and siding fast. It wears them out faster than it would a few miles inland.</p></details>

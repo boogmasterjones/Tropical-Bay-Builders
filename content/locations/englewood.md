@@ -1,6 +1,6 @@
 ---
-title: "General Contractor in Englewood, FL | Tropical Bay Builders"
-description: "Remodels, building, and storm repair made for the coast. We serve Englewood and the Manasota Key area."
+title: "General Contractor in Englewood, FL: Remodels & Storm Repair"
+description: "We are a local builder for Englewood and Manasota Key. We remodel, build new homes, and fix storm damage. 5-star rated on Google. Free estimates."
 name: "Englewood, FL"
 heading: "General Contractor in Englewood, FL"
 summary: "Remodels, building, and storm repair made for the coast. We serve Englewood and the Manasota Key area."
@@ -35,7 +35,7 @@ faqs:
   <div class="container content-section" style="border-top:none; margin-top:0; padding-top:0;">
     <p>About 30,000 people live in Englewood. The town is unusual. It sits on the line between Sarasota County and Charlotte County. The north part falls under Sarasota County. The south part of town is in Charlotte County. Which county handles your permit depends on your address. The town is quieter than some of its neighbors, with more homes. It has no busy downtown. So most of our work here is on single homes, not business or mixed-use buildings.</p>
     <h2>Remodeling &amp; New Construction in Englewood</h2>
-    <p>For most jobs in this town, the coast is the bigger real-world factor. Homes near Manasota Key and right on Lemon Bay get more direct salt air and wind-driven rain. They get more than inland homes just a few miles away. That affects every choice we make on a remodel or addition. It shapes the fasteners we pick. It shapes how we flash windows and doors. Many homes here were built in stages over the decades as the town grew. So it's common to find additions or updates from different times on the same home. We plan for that in a new remodel. That way it ties in with what is already there. It doesn't add one more patchwork layer you can see.</p>
+    <p>For most jobs in this town, the coast is the bigger real-world factor. Homes near Manasota Key and on Lemon Bay get more salt air and wind-driven rain. They get more than inland homes just a few miles away. That affects every choice we make on a remodel or addition. It shapes the fasteners we pick. It shapes how we flash windows and doors. Many homes here were built in stages over the decades as the town grew. So it's common to find additions or updates from different times on the same home. We plan for that in a new remodel. That way it ties in with what is already there. It doesn't add one more patchwork layer you can see.</p>
     <h2>Storm &amp; Water Damage Restoration in Englewood</h2>
     <p>Out on its barrier island, Manasota Key faces more storms than most areas we serve. Outside materials on Lemon Bay waterfront homes also wear out faster than on inland homes. If storm or water damage hits, we check it and secure the home first. Then we carry the job through the full rebuild as one contractor.</p>
     <p>We check which county applies to your address before any paperwork goes in. The two counties don't always use the same rules. It's worth checking, even if you've lived in Englewood for years. County lines here don't always follow a clear landmark or main road. You might expect they would.</p>

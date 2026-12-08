@@ -77,7 +77,7 @@ faqs:
       <h2>Builder Know-How, Used to Fix Fire Damage</h2>
     </div>
     <div class="grid-3">
-      <div class="card"><h3>Licensed &amp; Insured</h3><p>Licensed work is done under A Home Builders LLC, Certified General Contractor CGC1532614 (Tropical Bay Builders is its DBA). We're insured for restoration and rebuild work.</p></div>
+      <div class="card"><h3>Licensed &amp; Insured</h3><p>Licensed work is done under A Home Builders LLC, a Certified General Contractor. Its license is CGC1532614. Tropical Bay Builders is its DBA. We're insured for restoration and rebuild work.</p></div>
       <div class="card"><h3>One Crew, Start to Finish</h3><p>First we check the damage and make it safe. Then we are also the ones who can rebuild it right. There is no handoff to a new contractor.</p></div>
       <div class="card"><h3>Insurance Records</h3><p>We give you clear records of the damage to back up your claim. But the claim itself is handled between you and your insurer.</p></div>
     </div>

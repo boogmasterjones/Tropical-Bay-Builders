@@ -1,6 +1,6 @@
 ---
-title: "Storm & Hurricane Damage Restoration | North Port, FL"
-description: "Storm damage restoration in North Port, FL from a licensed general contractor. We fix homes hit by storms and hurricanes, from first tarp to full rebuild."
+title: "Storm Damage Restoration Contractor in North Port, FL"
+description: "Storm damage at your home? We tarp, fix, and rebuild homes in North Port, Port Charlotte, Punta Gorda, and Englewood. Licensed and insured. Free estimates."
 name: "Storm Damage Restoration"
 heading: "Storm Damage Restoration in Southwest Florida"
 summary: "We fix roof, frame and home damage after storms and hurricanes. A licensed general contractor runs the job, from the first tarp to the full rebuild."
@@ -83,7 +83,7 @@ faqs:
       <h2>Builder Know-How, Used to Fix Storm Damage</h2>
     </div>
     <div class="grid-3">
-      <div class="card"><h3>Licensed &amp; Insured</h3><p>Licensed work is done under A Home Builders LLC, Certified General Contractor CGC1532614 (Tropical Bay Builders is its DBA). We're insured for restoration and rebuild work.</p></div>
+      <div class="card"><h3>Licensed &amp; Insured</h3><p>Licensed work is done under A Home Builders LLC, a Certified General Contractor. Its license is CGC1532614. Tropical Bay Builders is its DBA. We're insured for restoration and rebuild work.</p></div>
       <div class="card"><h3>One Crew, Start to Finish</h3><p>First we check the damage and make it safe. Then we are also the ones who can rebuild it right. There is no handoff to a new contractor.</p></div>
       <div class="card"><h3>Insurance Records</h3><p>We give you clear records of the damage to back up your claim. But the claim itself is handled between you and your insurer.</p></div>
     </div>
@@ -158,7 +158,7 @@ faqs:
 
 ## Storm Repair for Homes and Small Businesses
 
-We work for both homeowners and businesses. We do storm damage restoration for homes and small business buildings along the Gulf Coast. Say a storm or hurricane hit a house in North Port. Or say it hit a small shop or office in [Port Charlotte](/locations/port-charlotte), [Punta Gorda](/locations/punta-gorda) or [Venice](/locations/venice). Either way, we start the same way. We check the damage. We tell you what we find in plain words. Then we give you a free estimate, no strings attached.
+We work for both homeowners and businesses. We do storm damage restoration for homes and small business buildings along the Gulf Coast. Say a storm or hurricane hit a house in North Port. Or it hit a small shop or office in [Port Charlotte](/locations/port-charlotte), [Punta Gorda](/locations/punta-gorda) or [Venice](/locations/venice). Either way, we start the same way. We check the damage. We tell you what we find in plain words. Then we give you a free estimate, no strings attached.
 
 We are a locally owned, licensed and insured general contractor. We are based in North Port. We serve Southwest Florida from Bradenton to Sanibel Island. Our hours are 24/7. And if something's not right after the job, we'll make it right.
 
@@ -166,4 +166,4 @@ We are a locally owned, licensed and insured general contractor. We are based in
 
 Storm damage is rarely just one problem. A damaged roof can let water into ceilings, walls and floors. Damage to the frame may need more than a patch. We are a full general contractor. So one crew does the repair and the rebuild. There is no handoff to a new contractor once the damage is checked.
 
-That can include [roofing](/services/roofing) repairs and [water damage and extraction](/services/water-damage-extraction) inside the home. It can also mean remodel work to put rooms back together. When the home is fixed, we can talk about [storm mitigation](/services/storm-mitigation) before the next storm season. Tell us about any of these when you call (941) 393-1144 or ask for an estimate. We will add them to your damage check.
+That can include [roofing](/services/roofing) repairs and [water damage and extraction](/services/water-damage-extraction) inside the home. It can also mean remodel work to put rooms back together. Once the home is fixed, we can talk about [storm mitigation](/services/storm-mitigation). Do it before the next storm season. Tell us about any of these when you call (941) 393-1144 or ask for an estimate. We will add them to your damage check.
