@@ -685,6 +685,22 @@ section { padding: 92px 0; position: relative; }
   color: var(--text-muted-dk);
 }
 .reviews-controls { display: flex; justify-content: center; gap: 12px; margin-top: 20px; }
+/* "See more Google reviews": closed <details>, so it takes no space until opened.
+   /reviews-live.js adds any newer reviews to the top of .rv-extra. */
+.rv-more { margin-top: 22px; text-align: center; }
+.rv-more > summary { list-style: none; }
+.rv-more > summary::-webkit-details-marker { display: none; }
+.rv-more > summary:focus-visible { outline: 3px solid var(--orange-500); outline-offset: 3px; }
+.rv-extra {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 20px;
+  margin-top: 24px;
+  text-align: left;
+}
+.rv-extra .review-quote { display: block; overflow: visible; -webkit-line-clamp: unset; line-clamp: none; white-space: pre-line; }
+.rv-all { grid-column: 1 / -1; text-align: center; margin: 6px 0 0; font-weight: 700; }
+.rv-all a { color: var(--blue-700); }
 
 /* Work gallery + reviews side by side */
 .work-reviews-split {

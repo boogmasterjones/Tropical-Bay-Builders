@@ -19,13 +19,13 @@ path: "/about"
       <div class="content-main">
         <h2>Our Story</h2>
         <p>We built our company on one simple idea. Homeowners should not have to juggle a bunch of contractors, subs and repair experts. They should get one job done right. It might be a kitchen remodel, a new addition or storm damage repair. Our crew handles it from the first estimate to the final walkthrough. One team owns it, start to finish.</p>
-        <p>We are based in North Port. We serve the Gulf Coast from Bradenton and Sarasota down through Fort Myers toward Sanibel Island. Our good name comes from clear estimates and quality work. It also comes from showing up when we say we will. We have a 5.0-star rating across 42 reviews. We work to earn that on every single job.</p>
+        <p>We are based in North Port. We serve the Gulf Coast from Bradenton and Sarasota down through Fort Myers toward Sanibel Island. Our good name comes from clear estimates and quality work. It also comes from showing up when we say we will. We have a <span data-rv="rating">5.0</span>-star rating across <span data-rv="count">43</span> reviews. We work to earn that on every single job.</p>
         <h3>What Sets Us Apart</h3>
         <ul class="icon-list">
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"></path></svg> Licensed &amp; insured general contractor (A Home Builders LLC, CGC1532614)</li>
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"></path></svg> Free, honest estimates with no pressure</li>
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"></path></svg> One crew to remodel, build &amp; restore</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"></path></svg> 5.0-star rating across 42 reviews</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"></path></svg> <span data-rv="rating">5.0</span>-star rating across <span data-rv="count">43</span> reviews</li>
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"></path></svg> Serving North Port &amp; Southwest Florida for 10+ years</li>
         </ul>
             <div class="cta-strip-wrap" style="padding-bottom:0; margin:32px 0;">
