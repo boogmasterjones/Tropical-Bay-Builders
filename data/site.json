@@ -42,8 +42,12 @@
         "closes": "23:59"
       }
     ],
-    "sameAs": [],
-    "googleMapsUrl": "",
+    "sameAs": [
+      "https://www.facebook.com/566515793207991",
+      "https://www.instagram.com/tropicalbaybuilders/",
+      "https://g.page/r/Ca6DPVG5ZtgjEBM"
+    ],
+    "googleMapsUrl": "https://g.page/r/Ca6DPVG5ZtgjEBM",
     "rating": {
       "value": 5,
       "count": 43

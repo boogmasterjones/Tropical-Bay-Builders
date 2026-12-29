@@ -22,7 +22,7 @@ const minutes = readingTime(post.body ?? '');
 const jsonLd = [blogPostingSchema({ ...data, path }), breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog' }, { name: data.title, path }]), ...(data.faqs.length > 0 ? [faqSchema(data.faqs)] : [])];
 ---
 
-<Base title={`${data.title} | ${site.brand.logoText}`} description={data.description} image={data.image} ogType="article" jsonLd={jsonLd}>
+<Base title={`${data.title} | ${site.brand.logoText}`.length <= 65 ? `${data.title} | ${site.brand.logoText}` : data.title} description={data.description} image={data.image} ogType="article" jsonLd={jsonLd}>
   <div class="page-header">
     <div class="container">
       <p class="breadcrumb"><a href="/">Home</a> / <a href="/blog">Blog</a> / {data.title}</p>

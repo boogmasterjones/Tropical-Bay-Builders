@@ -1,6 +1,6 @@
 ---
 title: "Service Areas | Tropical Bay Builders"
-description: "Tropical Bay Builders serves North Port, Port Charlotte, Punta Gorda, Venice, Englewood, Sarasota, and Fort Myers, FL."
+description: "We build, remodel and fix storm damage. We work in North Port, Port Charlotte, Punta Gorda, Venice, Englewood, Sarasota and Fort Myers, FL."
 heading: "Where We Work"
 subheading: "We are based in North Port, FL. We serve homes and businesses along the Gulf Coast. Our area runs from Bradenton and Sarasota down through Fort Myers and toward Sanibel Island. Below are the towns where we work the most."
 path: "/locations"

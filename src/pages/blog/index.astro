@@ -7,7 +7,7 @@ import { site } from '../../lib/site';
 const posts = await getPosts();
 const jsonLd = [breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog' }])];
 const title = "Tips & Guides | Tropical Bay Builders";
-const description = "Tips to help you remodel, build and fix storm damage in Southwest Florida. Written by the crew at Tropical Bay Builders.";
+const description = "Tips to help you remodel, build and fix storm damage in Southwest Florida. Our crew at Tropical Bay Builders wrote them for you. Read them here.";
 ---
 
 <Base title={title} description={description} jsonLd={jsonLd}>

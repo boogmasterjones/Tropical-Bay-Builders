@@ -1,6 +1,6 @@
 ---
 title: "General Contractor in Fort Myers, FL | Tropical Bay Builders"
-description: "From historic McGregor Boulevard to the River District, we work all over Fort Myers. We are a general contractor homeowners can count on."
+description: "We build and fix up homes all over Fort Myers. We work from McGregor Boulevard to the River District. Call us for a free quote today."
 name: "Fort Myers, FL"
 heading: "General Contractor in Fort Myers, FL"
 summary: "From historic McGregor Boulevard to the River District, we work all over Fort Myers. We are a general contractor homeowners can count on."
